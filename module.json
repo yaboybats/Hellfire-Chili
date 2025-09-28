@@ -1,0 +1,35 @@
+{
+    "id": "hellfire-chili",
+    "title": "Hellfire Chili",
+    "version": "1.0.0",
+    "manifest": "https://github.com/yaboybats/Hellfire-Chili/releases/latest/download/module.json",
+    "download": "https://github.com/yaboybats/Hellfire-Chili/releases/download/1.0.0/module.zip",
+    "compatibility": {
+        "minimum": "13",
+        "verified": "13"
+    },
+    "description": "<p>A series of alchemical food items allowing people to breathe fire with hellishly hot chili!</p>",
+    "authors": [
+        {
+            "name": "Bats",
+            "flags": {}
+        }
+    ],
+    "flags": {
+        "canUpload": true
+    },
+    "packs": [
+        {
+            "name": "Chili",
+            "label": "Hellfire Chili",
+            "path": "packs/Chili",
+            "type": "Item",
+            "ownership": {
+                "PLAYER": "OBSERVER",
+                "ASSISTANT": "OWNER"
+            },
+            "system": "pf2e",
+            "flags": {}
+        }
+    ]
+}
